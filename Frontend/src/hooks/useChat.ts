@@ -63,12 +63,14 @@ export const useChat = () => {
     setMessages(prev => [...prev, userMsg]);
     setIsLoading(true);
 
+    const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000';
+
     try {
       // Get Context from Window Object 
       const context = window.VetChatbotConfig || {};
 
       // Call your Backend API
-      const response = await axios.post('http://localhost:3000/api/chat', {
+      const response = await axios.post(`${API_URL}/api/chat`, {
         sessionId,
         message: text,
         context // Pass the context (userName, petName) to the backend
