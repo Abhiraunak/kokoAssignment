@@ -2,6 +2,9 @@
 
 A website-integrable chatbot SDK designed to answer veterinary questions using Google Gemini AI and handle appointment bookings via a conversational flow. Built with the MERN stack (MongoDB, Express, React, Node.js) and TypeScript.
 
+## Live Link :  
+    https://koko-assignment.vercel.app/
+
 ## Features
 
 * **Embeddable SDK:** A single script tag (`<script>`) adds the chatbot to any website.
